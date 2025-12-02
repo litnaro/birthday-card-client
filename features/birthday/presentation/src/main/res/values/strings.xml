@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="birthday_server_ip">Server IP</string>
+    <string name="birthday_port">Port</string>
+    <string name="birthday_connect">Connect</string>
+    <string name="birthday_loading">Loading...</string>
+    <string name="birthday_today_is">TODAY %1$s IS</string>
+    <plurals name="birthday_age_month_unit">
+        <item quantity="one">MONTH OLD!</item>
+        <item quantity="other">MONTHS OLD!</item>
+    </plurals>
+    <plurals name="birthday_age_year_unit">
+        <item quantity="one">YEAR OLD!</item>
+        <item quantity="other">YEARS OLD!</item>
+    </plurals>
+</resources>
